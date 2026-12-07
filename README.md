@@ -1,11 +1,19 @@
 # Lueur
 
-A concept-product site for a light app that follows sunrise and sunset where you live.
+Product site for **Lueur** — a lamp that keeps the sun's hours. A real-time WebGL lamp with a live clock and a colour temperature that follows the day.
 
-**Built with:** Next.js · React · TypeScript · three.js (@react-three/fiber)
+[![Live demo](https://img.shields.io/badge/live_demo-%E2%86%97-2ea44f?style=flat-square)](https://eliab-dev.github.io/lueur-site/)
+![License](https://img.shields.io/badge/license-MIT-black?style=flat-square)
+![Next.js](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![three.js](https://img.shields.io/badge/three.js-000000?style=flat-square&logo=three.js&logoColor=white)
 
-**Lueur** is an original concept product by Eljas B. The site has a draggable
-day-arc, light that shifts with the sun and WebGL-backed scenes.
+## Highlights
+
+- **Real-time 3D lamp** rendered with three.js / react-three-fiber.
+- **Sunrise → sunset backdrop** that shifts with the time of day.
+- **Live read-out** of the current time, colour temperature and output.
+- **Lueur** is an original concept product designed and built by Eljas B.
 
 ## Run it
 
@@ -19,7 +27,7 @@ Open http://localhost:3000.
 ## About
 
 An original front-end build by **Eljas B.** ([@eliab-dev](https://github.com/eliab-dev)).
-All names, numbers and brands shown in the UI are fictional.
+Lueur is a concept product; all names and numbers shown are fictional.
 
 ## License
 
